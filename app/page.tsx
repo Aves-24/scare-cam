@@ -158,15 +158,11 @@ export default function ScareCam() {
 
       {phase === 'idle' && (
         <div className="flex flex-col items-center gap-6 text-white px-8">
-          <h1 className="text-4xl font-bold tracking-tight">👻 ScareCam</h1>
-          <p className="text-gray-400 text-center max-w-xs text-lg">
-            Pokaż znajomemu ekran. Po 5 sekundach spotkają kogoś nieoczekiwanego...
-          </p>
           <button
             onClick={startCamera}
-            className="px-10 py-5 bg-red-600 rounded-2xl text-2xl font-semibold hover:bg-red-500 active:scale-95 transition-all shadow-lg shadow-red-900"
+            className="px-10 py-5 bg-white text-black rounded-2xl text-2xl font-semibold hover:bg-gray-100 active:scale-95 transition-all"
           >
-            Uruchom kamerę
+            📷 Uruchom kamerę
           </button>
         </div>
       )}
